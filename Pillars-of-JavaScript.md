@@ -18,9 +18,11 @@ var num = 2;
 
 #### High Order functions
 
-Propio del lenguaje funcional, son aquellas que pueden ser pasadas como variables, parámetros o retornadas como funciones mismas.
+> Antes que nada: funciones = arrays = objetos
+Propio del lenguaje funcional, son aquellas funciones que reciben o retornan funciones.
  
-Las  pasadas por referencia a otras funciones son llamadas internamente. Esto permite abstraer la funcionalidad de la función de orden más bajo y simplemente ser llamada para que haga su trabajo.
+Las  pasadas por referencia a otras funciones de "alto orden" son ejecutadas internamente como "callbacks" . Esto permite abstraer la funcionalidad de la función de orden más bajo y simplemente ser llamada para que haga su trabajo.
+
 - Cuando pasamos una función sin paréntesis, estamos pasando el objeto función en si mismo.
 - Cuando pasamos la función con paréntesis, estamos pasando su ejecución en si y posiblemente el valor que retorne. 
 
@@ -48,4 +50,26 @@ console.log(result);
 // output [2,4,6]
 
 
+```
+Podríamos pasar la referencia al objeto función y llamarlo después, simplemente parece un cambio de firma.
+```javascript
+let porTres = function(numero) {
+  return numero * 3;
+}
+
+const multiplicaTres = porTres;
+
+console.log(multiplicaTres(10)); //30
+```
+Podríamos también devolver una función y acá es donde se pone ricarda la cosa.
+```javascript
+function masGrandeQue(n) {
+  return (m) => m > n;
+}
+
+const masGrandeQue10 = masGrandeQue(10);
+const masGrandeQue20 = masGrandeQue(20);
+
+console.log(masGrandeQue10(12)); //true
+console.log(masGrandeQue20(12)); //false
 ```
