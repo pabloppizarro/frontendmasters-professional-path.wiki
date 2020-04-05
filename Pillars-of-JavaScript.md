@@ -21,7 +21,7 @@ var num = 2;
 #### 3. Call Stack
 En términos generales es el mecanismo del motor JS para hacer trackeo de el orden de ejecución de las funciones y referencias a las mismas. Como dijimos anteriormente, JS es un lenguaje de un SOLO hilo y sincrónico, es decir, no entiende de asincronismo muy internamente. 
 
-![](https://images.app.goo.gl/DN7xHjFm2BZbBiGBA)
+![callstack](https://i.ytimg.com/vi/2ZH_1d8TYVg/maxresdefault.jpg)
 
 #### High Order functions
 
