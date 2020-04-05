@@ -1,9 +1,11 @@
 
-#### Execution Context
+El lenguaje funcional, de un solo hilo y sincrónico (si, debajo del capó js no es async) que nos ha dado la madre digital. 
+
+#### 1. Execution Context
 
 Cada vez que corremos código javascript el motor (V8) crea un “global execution context” donde va a correr todo nuestro código de forma secuencial y sincrónica. Guarda todas las variables y las declaraciones de funciones en la “Global Memory”.
 
-#### Global Memory
+#### 2. Global Memory
 
 Es la memoria global o “global scope” qué utiliza el motor para guardar referencias a las variables y a funciones.
 
@@ -15,6 +17,11 @@ var num = 2;
 ```
 
 ![js global memory](https://miro.medium.com/max/1600/1*tMw7xMoDVUHzzgws7vGuAg.png)
+
+#### 3. Call Stack
+En términos generales es el mecanismo del motor JS para hacer trackeo de el orden de ejecución de las funciones y referencias a las mismas. Como dijimos anteriormente, JS es un lenguaje de un SOLO hilo y sincrónico, es decir, no entiende de asincronismo muy internamente. 
+
+![](https://images.app.goo.gl/DN7xHjFm2BZbBiGBA)
 
 #### High Order functions
 
